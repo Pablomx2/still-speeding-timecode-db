@@ -1,5 +1,6 @@
 {
-  "verified": "October 2026",
+  "verified": "December 28, 2026",
+  "lastChecked": "2026-12-28",
   "cameras": [
     {
       "brand": "AJA",
@@ -453,6 +454,13 @@
       "pulldown24": true
     },
     {
+      "brand": "Fujifilm",
+      "model": "X-T6",
+      "tc": "USB-C / BT",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 240"
+    },
+    {
       "brand": "GoPro",
       "model": "HERO 12 / 13 Black",
       "tc": "QR Code / BT",
@@ -492,6 +500,14 @@
       "pulldown24": true
     },
     {
+      "brand": "Insta360",
+      "model": "X6",
+      "tc": "None (LTC via Audio)",
+      "audio": "USB-C (via adapter) / BT",
+      "fps": "23.98 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 100 · 120",
+      "pulldown24": true
+    },
+    {
       "brand": "Kinefinity",
       "model": "MAVO Edge 6K/8K",
       "tc": "5-pin LEMO",
@@ -518,6 +534,14 @@
       "model": "Z6 III",
       "tc": "Wireless ATOMOS AirGlu",
       "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Nikon",
+      "model": "Z70",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "3.5mm TRS (32-bit float); Digital Hot Shoe",
       "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
       "pulldown24": true
     },
@@ -641,6 +665,13 @@
       "audio": "(1x) 3.5mm TRS Stereo",
       "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
       "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX SHX1 (AU-SHX1)",
+      "tc": "BNC In/Out / BT",
+      "audio": "3.5mm TRS (32-bit float); (2x) 3-pin XLR (+48V via AU-XHU1 handle)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
     },
     {
       "brand": "Panasonic",

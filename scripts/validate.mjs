@@ -13,6 +13,7 @@ const brandFile = readJson("../data/brands.json");
 const cableRules = readJson("../data/cables.json");
 
 assert(typeof camFile.verified === "string" && camFile.verified.trim().length > 0, "cameras.json: missing 'verified' date string");
+assert(typeof camFile.lastChecked === "string" && /^\d{4}-\d{2}-\d{2}$/.test(camFile.lastChecked), "cameras.json: 'lastChecked' must be YYYY-MM-DD");
 assert(Array.isArray(camFile.cameras) && camFile.cameras.length > 0, "cameras.json: 'cameras' must be a non-empty array");
 
 // Validate cable rules

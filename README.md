@@ -30,7 +30,7 @@ Optional fields:
 - `"fpsNote": "..."` — custom frame-rate caveat.
 - `"tcSettings": { "run": "...", "sync": "...", "regen": "...", "note": "..." }` — per-camera override of `data/brands.json`.
 
-2. Update `"verified"` at the top of `data/cameras.json` if you re-checked specs.
+2. Update `"verified"` (display date) and `"lastChecked"` (`YYYY-MM-DD`) at the top of `data/cameras.json`, and add a line to the Update Log below.
 3. Run the validator before committing:
 
 ```bash
@@ -44,3 +44,8 @@ python3 -m http.server 8743
 ```
 
 Then open `http://localhost:8743`.
+
+## Update Log
+
+- **2026-12-28** (`142` cameras) — Added Panasonic LUMIX SHX1 (AU-SHX1), Nikon Z70, Fujifilm X-T6, and Insta360 X6.
+- **2026-10** (`138` cameras) — Verified connector data; added Sony FX5, GoPro MISSION 1 / PRO, Panasonic LUMIX S1II.
