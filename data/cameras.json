@@ -1,0 +1,1011 @@
+{
+  "verified": "October 2026",
+  "cameras": [
+    {
+      "brand": "AJA",
+      "model": "CION",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa 35",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 6-pin LEMO (Line); (3x) Mini XLR via AEM-1 module (2x +48V Mic/Line, 1x AES)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa 65",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · up to 27fps at 6.5K"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa Classic / EV",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa LF",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 90fps"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa Mini",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin LEMO",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa Mini LF",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 6-pin LEMO",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 90fps"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa SXT",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Arri",
+      "model": "Alexa XT / Plus / Studio",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Arri",
+      "model": "Amira",
+      "tc": "BNC",
+      "audio": "(1x) 5-pin XLR; (2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 200fps"
+    },
+    {
+      "brand": "BirdDog",
+      "model": "Eyes P200",
+      "tc": "None",
+      "audio": "3.5mm TRS LINE",
+      "fps": "25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "4K URSA",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Cinema Camera 6K (FF)",
+      "tc": "Audio Inputs (3.5mm / Mini XLR)",
+      "audio": "(2x) 3-pin Mini XLR (+48V); (1x) 3.5mm Mic",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Micro Studio 4K G2",
+      "tc": "None",
+      "audio": "(1x) 3.5mm TRS",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Other Models",
+      "tc": "None",
+      "audio": "(2x) ¼\" Jack",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60",
+      "fpsNote": "Supported rates vary by model."
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Pocket 4K",
+      "tc": "Audio Inputs (3.5mm / Mini XLR)",
+      "audio": "(1x) 3-pin Mini XLR (+48V); (1x) 3.5mm Mic",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Pocket 6K G2",
+      "tc": "Audio Inputs (3.5mm / Mini XLR)",
+      "audio": "(2x) 3-pin Mini XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Pocket 6K Pro",
+      "tc": "Audio Inputs (3.5mm / Mini XLR)",
+      "audio": "(2x) 3-pin Mini XLR (+48V); (1x) 3.5mm Mic",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "PYXIS 6K/12K",
+      "tc": "BNC",
+      "audio": "(1x) 3-pin Mini XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · up to 120fps (off-speed)"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Studio 4K Plus",
+      "tc": "None",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "Studio 4K Pro",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V); (1x) 3.5mm TRS",
+      "fps": "25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "URSA Broadcast G2",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "URSA Cine 12K / 17K",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "URSA Mini 4.6K",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Blackmagic",
+      "model": "URSA Mini Pro",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · up to 300fps (G2)"
+    },
+    {
+      "brand": "Canon",
+      "model": "1D C",
+      "tc": "None",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "1D X Mark III",
+      "tc": "None",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "5D/7D",
+      "tc": "None",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "80D",
+      "tc": "None",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "C100",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Canon",
+      "model": "C200",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "C300",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Canon",
+      "model": "C300 Mark II / III",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V); (1x) 3.5mm Mic",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "C400",
+      "tc": "DIN 1.0/2.3",
+      "audio": "(2x) 3-pin Mini XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "C50",
+      "tc": "DIN 1.0/2.3",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "C500",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Canon",
+      "model": "C500 Mark II",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V); (1x) 3.5mm Mic",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "C70",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin Mini XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "C80",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin Mini XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "EOS R1",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "EOS R5",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "EOS R5 Mark II",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "EOS R6 III",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94",
+      "pulldown24": true
+    },
+    {
+      "brand": "Canon",
+      "model": "ME20F-SH",
+      "tc": "None (Genlock BNC only)",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Canon",
+      "model": "R5C",
+      "tc": "DIN 1.0/2.3",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Canon",
+      "model": "XA10/15/20/25",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "Canon",
+      "model": "XA40",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "Canon",
+      "model": "XF100/200/300",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "Canon",
+      "model": "XF105/205/305/605/705",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "DJI",
+      "model": "Inspire 3",
+      "tc": "3.5mm (via Remote)",
+      "audio": "3.5mm TRS on Remote",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "DJI",
+      "model": "Mavic 3 Pro Cine",
+      "tc": "None",
+      "audio": "No external input",
+      "fps": "23.98 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "DJI",
+      "model": "Osmo Action 4/5",
+      "tc": "USB-C / 3.5mm (via adapter)",
+      "audio": "3.5mm (via USB-C adapter) / DJI Mic (OsmoAudio)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "DJI",
+      "model": "Osmo Pocket 3",
+      "tc": "USB-C",
+      "audio": "DJI Mic (OsmoAudio wireless) / USB-C",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "DJI",
+      "model": "Ronin 4D 6K/8K",
+      "tc": "BNC (Expansion Plate) / 3.5mm Mic (Audio TC)",
+      "audio": "(2x) 3-pin XLR (+48V) via Expansion Plate; 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Freefly",
+      "model": "Ember S5K",
+      "tc": "None",
+      "audio": "No external input",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · up to 300fps"
+    },
+    {
+      "brand": "Fujifilm",
+      "model": "GFX ETERNA 55",
+      "tc": "BNC In/Out / ATOMOS AirGlu",
+      "audio": "3.5mm TRS; (2x) XLR via TASCAM CA-XLR2d",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Fujifilm",
+      "model": "GFX100 II",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94",
+      "pulldown24": true
+    },
+    {
+      "brand": "Fujifilm",
+      "model": "X-H2",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "3.5mm TRS; (2x) Combo XLR/¼\" via TASCAM CA-XLR2d",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "Fujifilm",
+      "model": "X-H2S",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "3.5mm TRS; (2x) Combo XLR/¼\" via TASCAM CA-XLR2d",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "Fujifilm",
+      "model": "X-T5 / X-T4",
+      "tc": "None",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Fujifilm",
+      "model": "X-T50",
+      "tc": "None",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94",
+      "pulldown24": true
+    },
+    {
+      "brand": "GoPro",
+      "model": "HERO 12 / 13 Black",
+      "tc": "QR Code / BT",
+      "audio": "Media Mod / 3.5mm Adapter",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "GoPro",
+      "model": "MISSION 1 / MISSION 1 PRO",
+      "tc": "3.5mm (LTC In)",
+      "audio": "(1x) 3.5mm Mic/Line; BT / USB-C",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94 · up to 240fps (4K)",
+      "pulldown24": true
+    },
+    {
+      "brand": "Grass Valley",
+      "model": "LDX 100 / 150",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "Insta360",
+      "model": "Ace Pro 2",
+      "tc": "USB-C / BT",
+      "audio": "3.5mm TRS (via adapter)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "Insta360",
+      "model": "X4 / X5",
+      "tc": "USB-C / BT",
+      "audio": "3.5mm TRS (via adapter)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Kinefinity",
+      "model": "MAVO Edge 6K/8K",
+      "tc": "5-pin LEMO",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 150fps"
+    },
+    {
+      "brand": "Kinefinity",
+      "model": "MAVO mark2 LF / S35",
+      "tc": "5-pin LEMO",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 75fps at 6K"
+    },
+    {
+      "brand": "Nikon",
+      "model": "Z6 II / Z7 II",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Nikon",
+      "model": "Z6 III",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Nikon",
+      "model": "Z9 / Z8",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Nikon",
+      "model": "ZR",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "AG-AF100A",
+      "tc": "None (menu jam via Video Out)",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "AG-CX350 / CX10",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "AG-DVX200",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "AU-EVA1",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "DC-GH5s",
+      "tc": "Flash Synchro (BNC cable supplied)",
+      "audio": "3.5mm TRS; (2x) 3-pin XLR (+48V via DMW-XLR1)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 180",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "HDX900",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V); 5-pin XLR",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "Lumix BS1H",
+      "tc": "BNC",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX G9II",
+      "tc": "None",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX GH6",
+      "tc": "Flash Synchro (BNC cable supplied)",
+      "audio": "3.5mm TRS; (2x) 3-pin XLR (+48V via DMW-XLR1)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX GH7",
+      "tc": "Flash Synchro (BNC cable supplied)",
+      "audio": "3.5mm TRS; (2x) 3-pin XLR (+48V via DMW-XLR1/XLR2)",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX S1 / S1R",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 180",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX S1H",
+      "tc": "Flash Synchro (BNC cable supplied)",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX S1II",
+      "tc": "Wireless ATOMOS AirGlu",
+      "audio": "3.5mm TRS; (2x) 3-pin XLR (+48V via DMW-XLR2)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "LUMIX S5II / S5IIX",
+      "tc": "None (LTC via Audio)",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Panasonic",
+      "model": "Varicam 35 / Pure",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 240fps"
+    },
+    {
+      "brand": "Panasonic",
+      "model": "Varicam LT",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 240fps"
+    },
+    {
+      "brand": "Panavision",
+      "model": "Genesis",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Panavision",
+      "model": "Millennium DXL/DXL2",
+      "tc": "5-pin LEMO",
+      "audio": "Optional wireless block",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "RED",
+      "model": "DRAGON",
+      "tc": "4-pin LEMO",
+      "audio": "(2x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 300fps"
+    },
+    {
+      "brand": "RED",
+      "model": "EPIC",
+      "tc": "4-pin LEMO",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "RED",
+      "model": "GEMINI",
+      "tc": "4-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "RED",
+      "model": "Helium",
+      "tc": "4-pin LEMO (w/ expander)",
+      "audio": "3.5mm TRS (w/ expander)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 300fps"
+    },
+    {
+      "brand": "RED",
+      "model": "Komodo 6K",
+      "tc": "9-pin EXT LEMO (via adapter)",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "RED",
+      "model": "Komodo-X",
+      "tc": "9-pin EXT LEMO (via adapter) / 5-pin LEMO on Pro I/O",
+      "audio": "(1x) 5-pin 00B LEMO (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 160fps"
+    },
+    {
+      "brand": "RED",
+      "model": "Monstro 8K VV (DSMC2)",
+      "tc": "5-pin LEMO (w/ expander)",
+      "audio": "(1x) 3.5mm TRS (w/ expander)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 75fps at 8K"
+    },
+    {
+      "brand": "RED",
+      "model": "One",
+      "tc": "5-pin LEMO",
+      "audio": "(4x) 3-pin Mini XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · up to 120fps"
+    },
+    {
+      "brand": "RED",
+      "model": "Ranger",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "RED",
+      "model": "Scarlet",
+      "tc": "4-pin LEMO",
+      "audio": "(1x) 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · up to 120fps"
+    },
+    {
+      "brand": "RED",
+      "model": "V-Raptor",
+      "tc": "9-pin EXT LEMO (via adapter)",
+      "audio": "(1x) 5-pin 00B LEMO (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 600fps"
+    },
+    {
+      "brand": "RED",
+      "model": "V-Raptor [X] / Raptor [X]",
+      "tc": "9-pin EXT LEMO (via adapter)",
+      "audio": "(1x) 5-pin 00B LEMO (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 600fps"
+    },
+    {
+      "brand": "RED",
+      "model": "V-Raptor XL",
+      "tc": "5-pin LEMO",
+      "audio": "(1x) 5-pin 00B LEMO (+48V); XLR via adapter",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 600fps"
+    },
+    {
+      "brand": "RED",
+      "model": "WEAPON",
+      "tc": "4-pin LEMO",
+      "audio": "(1x) 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 300fps"
+    },
+    {
+      "brand": "Sigma",
+      "model": "fp / fp L",
+      "tc": "None (LTC via Audio)",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "A6700",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS; MI Shoe Digital",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "A7 IV / A7R V",
+      "tc": "None (LTC via Audio)",
+      "audio": "(1x) 3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "A7S II / A7 III",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "A7S III / A1",
+      "tc": "Multi/Micro USB (VMC-BNCM1)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "A9iii",
+      "tc": "Multi/Micro USB (VMC-BNCM1)",
+      "audio": "3.5mm TRS Stereo",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "Burano",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Sony",
+      "model": "F23 / F35",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Sony",
+      "model": "F55 / F5",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 240fps (HFR)"
+    },
+    {
+      "brand": "Sony",
+      "model": "F65",
+      "tc": "BNC",
+      "audio": "None",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Sony",
+      "model": "FR7",
+      "tc": "BNC",
+      "audio": "(1x) 5-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Sony",
+      "model": "FS7 / FS700",
+      "tc": "BNC (FS7) / None (FS700)",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · up to 240fps (FS700)"
+    },
+    {
+      "brand": "Sony",
+      "model": "FX2",
+      "tc": "Multi/Micro USB (VMC-BNCM1)",
+      "audio": "3.5mm TRS; (2x) Combo XLR/TRS via XLR-H1 handle",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Sony",
+      "model": "FX3 / FX30",
+      "tc": "Multi/Micro USB (VMC-BNCM1)",
+      "audio": "3.5mm TRS; (2x) Combo XLR/TRS via XLR-H1 handle",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Sony",
+      "model": "FX5",
+      "tc": "USB-C (VMC-BNCU1)",
+      "audio": "3.5mm TRS; (2x) Combo XLR/TRS via XLR-H2 handle",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Sony",
+      "model": "FX6",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240"
+    },
+    {
+      "brand": "Sony",
+      "model": "FX9",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Sony",
+      "model": "HDC 2500L",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Sony",
+      "model": "HDC-5500 / HDC-3500",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 25 · 29.97 · 50 · 59.94"
+    },
+    {
+      "brand": "Sony",
+      "model": "HDC-F5500",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Sony",
+      "model": "HDW F900R",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR; 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30"
+    },
+    {
+      "brand": "Sony",
+      "model": "PMW-F3",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60"
+    },
+    {
+      "brand": "Sony",
+      "model": "PXW-FS5 / FS5 II",
+      "tc": "None (LTC via Audio)",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120 · 240"
+    },
+    {
+      "brand": "Sony",
+      "model": "PXW-Z150 / NX100",
+      "tc": "None",
+      "audio": "(2x) 3-pin XLR (+48V); 3.5mm TRS",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Sony",
+      "model": "PXW-Z280 / Z190",
+      "tc": "BNC",
+      "audio": "(2x) 3-pin XLR (+48V)",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Sony",
+      "model": "Venice",
+      "tc": "BNC",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Sony",
+      "model": "Venice 2",
+      "tc": "BNC In & Out",
+      "audio": "(1x) 5-pin XLR",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 47.95 · 48 · 50 · 59.94 · 60 · up to 120fps"
+    },
+    {
+      "brand": "Sony",
+      "model": "ZV-E1",
+      "tc": "None (LTC via Audio)",
+      "audio": "3.5mm TRS; MI Shoe Digital",
+      "fps": "23.98 · 25 · 29.97 · 30 · 50 · 59.94 · 60 · 120",
+      "pulldown24": true
+    },
+    {
+      "brand": "Vision Research",
+      "model": "Phantom Flex (2.5K)",
+      "tc": "BNC / Fischer",
+      "audio": "AES/EBU (via Capture cable)",
+      "fps": "23.98 · 24 · 25 · 29.97 · up to 2564fps at 2.5K"
+    },
+    {
+      "brand": "Vision Research",
+      "model": "Phantom Flex4K",
+      "tc": "BNC / Fischer (Mini-BOB)",
+      "audio": "AES/EBU (via Mini-BOB)",
+      "fps": "23.98 · 24 · 25 · 29.97 · up to 1000fps at 4K"
+    },
+    {
+      "brand": "Vision Research",
+      "model": "Phantom VEO 4K",
+      "tc": "BNC / Fischer",
+      "audio": "AES/EBU (Digital)",
+      "fps": "23.98 · 24 · 25 · 29.97 · up to 1000fps at 1080p"
+    },
+    {
+      "brand": "Z Cam",
+      "model": "E2",
+      "tc": "Adapter to BNC",
+      "audio": "5-pin LEMO",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    },
+    {
+      "brand": "Z Cam",
+      "model": "E2-F6 / F8",
+      "tc": "Adapter to BNC",
+      "audio": "(1x) 5-pin LEMO",
+      "fps": "23.98 · 24 · 25 · 29.97 · 30 · 48 · 50 · 59.94 · 60 · 120"
+    }
+  ]
+}

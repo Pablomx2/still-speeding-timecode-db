@@ -1,0 +1,72 @@
+[
+  {
+    "pattern": "^none \\(ltc via audio\\)",
+    "cable": "3.5mm → 3.5mm LTC cable (uses an audio input)",
+    "kind": "audio"
+  },
+  {
+    "pattern": "^none",
+    "cable": "No TC input — sync in post (waveform / slate)",
+    "kind": "none"
+  },
+  {
+    "pattern": "vmc-bncu1",
+    "cable": "Sony VMC-BNCU1 (USB-C) + BNC TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "vmc-bncm1",
+    "cable": "Sony VMC-BNCM1 (Multi) + BNC TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "flash sync",
+    "cable": "Flash-sync BNC adapter (supplied) + BNC TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "din 1\\.0/2\\.3",
+    "cable": "3.5mm → DIN 1.0/2.3 TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "9-pin",
+    "cable": "3.5mm → RED 9-pin EXT TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "5-pin lemo",
+    "cable": "3.5mm → 5-pin LEMO (0B) TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "4-pin lemo",
+    "cable": "3.5mm → 4-pin LEMO TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "bnc",
+    "cable": "3.5mm → BNC TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "airglu",
+    "cable": "Atomos UltraSync BLUE (AirGlu BT) — wireless",
+    "kind": "wireless"
+  },
+  {
+    "pattern": "qr code",
+    "cable": "GoPro Labs QR / Bluetooth sync — no cable",
+    "kind": "wireless"
+  },
+  {
+    "pattern": "usb-c",
+    "cable": "3.5mm → USB-C TC cable",
+    "kind": "wired"
+  },
+  {
+    "pattern": "audio|mic|3\\.5mm",
+    "cable": "3.5mm → 3.5mm LTC cable (uses an audio input)",
+    "kind": "audio"
+  }
+]

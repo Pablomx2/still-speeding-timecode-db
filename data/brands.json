@@ -1,0 +1,52 @@
+{
+  "default": {
+    "run": "Free Run",
+    "sync": "External / Audio LTC",
+    "regen": "Preset / Jam",
+    "note": "Standard dual-system setup: Jam to external source, set to Free Run."
+  },
+  "brands": {
+    "Arri": {
+      "run": "Free Run",
+      "sync": "Ext LTC",
+      "regen": "Regen",
+      "note": "Set to Regen if keeping a sync box continuously attached. Project rate must perfectly match incoming TC."
+    },
+    "Sony": {
+      "run": "Free Run",
+      "sync": "Ext Link",
+      "regen": "Preset",
+      "note": "TC Make: Preset. TC Run: Free Run. Ext Link must be actively selected to accept the jam."
+    },
+    "RED": {
+      "run": "Free Run",
+      "sync": "External",
+      "regen": "Jam",
+      "note": "REDs auto-jam when they see valid LTC. Check that the TC indicator icon turns green on the monitor."
+    },
+    "Canon": {
+      "run": "Free Run",
+      "sync": "TC IN",
+      "regen": "Preset",
+      "note": "Set TC to Preset. If using a C-series body (C300/C500), ensure the physical TC toggle switch is set to IN."
+    },
+    "Blackmagic": {
+      "run": "Free Run",
+      "sync": "Ext TC",
+      "regen": "Auto-Jam",
+      "note": "BMD cameras automatically jam to incoming timecode; no manual regen trigger is usually needed."
+    },
+    "Panasonic": {
+      "run": "Free Run",
+      "sync": "TC IN",
+      "regen": "Preset",
+      "note": "Select TC IN. If using audio LTC via a 3.5mm jack, ensure it is routed in the system menus."
+    },
+    "DJI": {
+      "run": "Free Run",
+      "sync": "Ext Source",
+      "regen": "Preset",
+      "note": "Use proper expansion plate or audio adapter for TC injection (e.g., Ronin 4D)."
+    }
+  }
+}
